@@ -1,0 +1,19 @@
+{
+  "name": "trycucumberplaywright",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+  "test": "cucumber-js --require steps/**/*.js --require support/**/*.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@cucumber/cucumber": "^13.0.0",
+    "@playwright/test": "^1.60.0",
+    "cucumber-html-reporter": "^7.2.0",
+    "playwright": "^1.60.0"
+  }
+}

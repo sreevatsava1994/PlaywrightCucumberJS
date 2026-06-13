@@ -1,0 +1,165 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "validate-error-message-on-login-functionality;validate-error-messages-on-login-screen",
+        "keyword": "Scenario Outline",
+        "line": 20,
+        "name": "Validate error messages on login screen",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 401022900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 12,
+            "name": "User launches 'https://rahulshettyacademy.com/loginpagePractise/' and verify the title is 'LoginPage Practise | Rahul Shetty Academy'",
+            "match": {
+              "location": "steps\\Login.steps.js:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3105721400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 13,
+            "name": "User enters valid username and password as 'sree1' and 'Value3'",
+            "match": {
+              "location": "steps\\Login.steps.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 34206100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 14,
+            "name": "User clicks on the 'Sign In' button",
+            "match": {
+              "location": "steps\\Login.steps.js:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 45349400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 15,
+            "name": "User verifies the error message displayed as 'Incorrect username/password.'",
+            "match": {
+              "location": "steps\\Login.steps.js:30"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2349788599
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ErrorValidations1",
+            "line": 10
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "validate-error-message-on-login-functionality;validate-error-messages-on-login-screen",
+        "keyword": "Scenario Outline",
+        "line": 19,
+        "name": "Validate error messages on login screen",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 400959599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 12,
+            "name": "User launches 'https://rahulshettyacademy.com/loginpagePractise/' and verify the title is 'LoginPage Practise | Rahul Shetty Academy'",
+            "match": {
+              "location": "steps\\Login.steps.js:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3051668599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 13,
+            "name": "User enters valid username and password as 'sree' and 'Value2'",
+            "match": {
+              "location": "steps\\Login.steps.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 32162999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 14,
+            "name": "User clicks on the 'Sign In' button",
+            "match": {
+              "location": "steps\\Login.steps.js:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 38736100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 15,
+            "name": "User verifies the error message displayed as 'Incorrect username/password.'",
+            "match": {
+              "location": "steps\\Login.steps.js:30"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2339416299
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ErrorValidations1",
+            "line": 10
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "validate-error-message-on-login-functionality",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Validate Error message on login functionality",
+    "tags": [],
+    "uri": "features\\ErrorValidation.feature"
+  }
+]
