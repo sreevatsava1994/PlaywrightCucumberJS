@@ -13,10 +13,16 @@ const config = {
   // Shared settings for all the projects below.
   use:{
     browserName:'chromium',
-    headless:true,
+    headless:false,
     screenshot:'on',
     trace:'on'
   },
+  projects: [
+    {
+      name: 'chromium',
+      use: { ...devices['Desktop Chrome'], headless:false },
+    }
+  ]
 };
 
 module.exports=config;

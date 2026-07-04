@@ -4,595 +4,100 @@
     "elements": [
       {
         "description": "",
-        "id": "validate-error-message-on-login-functionality;validate-error-messages-on-login-screen",
+        "id": "ai-testing-playground-interactions;user-opens-ai-testing-playground-and-clicks-the-moving-target-button",
         "keyword": "Scenario",
         "line": 4,
-        "name": "Validate error messages on login screen",
+        "name": "User opens AI Testing Playground and clicks the moving target button",
         "steps": [
           {
             "keyword": "Before",
-            "hidden": true,
-            "result": {
-              "status": "failed",
-              "duration": 460500,
-              "error_message": "Error: options.wsEndpoint is required\n    at assert (C:\\TryCucumberPlaywright\\node_modules\\playwright-core\\lib\\coreBundle.js:638:11)\n    at BrowserType2.connect (C:\\TryCucumberPlaywright\\node_modules\\playwright-core\\lib\\coreBundle.js:58315:9)\n    at World.<anonymous> (C:\\TryCucumberPlaywright\\support\\hooks.js:12:35)"
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Given ",
-            "line": 5,
-            "name": "User launches 'https://rahulshettyacademy.com/loginpagePractise/' and verify the title is 'LoginPage Practise | Rahul Shetty Academy'",
-            "match": {
-              "location": "steps\\Login.steps.js:5"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 6,
-            "name": "User enters valid username and password as 'rahulshettyacademy' and 'Learning'",
-            "match": {
-              "location": "steps\\Login.steps.js:10"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 7,
-            "name": "User clicks on the 'Sign In' button",
-            "match": {
-              "location": "steps\\Login.steps.js:26"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 8,
-            "name": "User verifies the error message displayed as 'Incorrect username/password.'",
-            "match": {
-              "location": "steps\\Login.steps.js:30"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          }
-        ],
-        "tags": [
-          {
-            "name": "@ErrorValidations",
-            "line": 3
-          }
-        ],
-        "type": "scenario"
-      },
-      {
-        "description": "",
-        "id": "validate-error-message-on-login-functionality;validate-error-messages-on-login-screen",
-        "keyword": "Scenario Outline",
-        "line": 19,
-        "name": "Validate error messages on login screen",
-        "steps": [
-          {
-            "keyword": "Before",
-            "hidden": true,
-            "result": {
-              "status": "failed",
-              "duration": 77800,
-              "error_message": "Error: options.wsEndpoint is required\n    at assert (C:\\TryCucumberPlaywright\\node_modules\\playwright-core\\lib\\coreBundle.js:638:11)\n    at BrowserType2.connect (C:\\TryCucumberPlaywright\\node_modules\\playwright-core\\lib\\coreBundle.js:58315:9)\n    at World.<anonymous> (C:\\TryCucumberPlaywright\\support\\hooks.js:12:35)"
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Given ",
-            "line": 12,
-            "name": "User launches 'https://rahulshettyacademy.com/loginpagePractise/' and verify the title is 'LoginPage Practise | Rahul Shetty Academy'",
-            "match": {
-              "location": "steps\\Login.steps.js:5"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 13,
-            "name": "User enters valid username and password as 'sree' and 'Value2'",
-            "match": {
-              "location": "steps\\Login.steps.js:10"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 14,
-            "name": "User clicks on the 'Sign In' button",
-            "match": {
-              "location": "steps\\Login.steps.js:26"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 15,
-            "name": "User verifies the error message displayed as 'Incorrect username/password.'",
-            "match": {
-              "location": "steps\\Login.steps.js:30"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          }
-        ],
-        "tags": [
-          {
-            "name": "@ErrorValidations1",
-            "line": 10
-          }
-        ],
-        "type": "scenario"
-      },
-      {
-        "description": "",
-        "id": "validate-error-message-on-login-functionality;validate-error-messages-on-login-screen",
-        "keyword": "Scenario Outline",
-        "line": 20,
-        "name": "Validate error messages on login screen",
-        "steps": [
-          {
-            "keyword": "Before",
-            "hidden": true,
-            "result": {
-              "status": "failed",
-              "duration": 81799,
-              "error_message": "Error: options.wsEndpoint is required\n    at assert (C:\\TryCucumberPlaywright\\node_modules\\playwright-core\\lib\\coreBundle.js:638:11)\n    at BrowserType2.connect (C:\\TryCucumberPlaywright\\node_modules\\playwright-core\\lib\\coreBundle.js:58315:9)\n    at World.<anonymous> (C:\\TryCucumberPlaywright\\support\\hooks.js:12:35)"
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Given ",
-            "line": 12,
-            "name": "User launches 'https://rahulshettyacademy.com/loginpagePractise/' and verify the title is 'LoginPage Practise | Rahul Shetty Academy'",
-            "match": {
-              "location": "steps\\Login.steps.js:5"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 13,
-            "name": "User enters valid username and password as 'sree1' and 'Value3'",
-            "match": {
-              "location": "steps\\Login.steps.js:10"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 14,
-            "name": "User clicks on the 'Sign In' button",
-            "match": {
-              "location": "steps\\Login.steps.js:26"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 15,
-            "name": "User verifies the error message displayed as 'Incorrect username/password.'",
-            "match": {
-              "location": "steps\\Login.steps.js:30"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          }
-        ],
-        "tags": [
-          {
-            "name": "@ErrorValidations1",
-            "line": 10
-          }
-        ],
-        "type": "scenario"
-      },
-      {
-        "description": "",
-        "id": "validate-error-message-on-login-functionality;validate-error-messages-on-login-screen",
-        "keyword": "Scenario Outline",
-        "line": 31,
-        "name": "Validate error messages on login screen",
-        "steps": [
-          {
-            "keyword": "Before",
-            "hidden": true,
-            "result": {
-              "status": "failed",
-              "duration": 145900,
-              "error_message": "Error: options.wsEndpoint is required\n    at assert (C:\\TryCucumberPlaywright\\node_modules\\playwright-core\\lib\\coreBundle.js:638:11)\n    at BrowserType2.connect (C:\\TryCucumberPlaywright\\node_modules\\playwright-core\\lib\\coreBundle.js:58315:9)\n    at World.<anonymous> (C:\\TryCucumberPlaywright\\support\\hooks.js:12:35)"
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Given ",
-            "line": 24,
-            "name": "User launches 'https://rahulshettyacademy.com/loginpagePractise/' and verify the title is 'LoginPage Practise | Rahul Shetty Academy'",
-            "match": {
-              "location": "steps\\Login.steps.js:5"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 25,
-            "name": "User enters valid username and password as 'sree2' and 'Value2'",
-            "match": {
-              "location": "steps\\Login.steps.js:10"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 26,
-            "name": "User clicks on the 'Sign In' button",
-            "match": {
-              "location": "steps\\Login.steps.js:26"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 27,
-            "name": "User verifies the error message displayed as 'Incorrect username/password.'",
-            "match": {
-              "location": "steps\\Login.steps.js:30"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          }
-        ],
-        "tags": [
-          {
-            "name": "@ErrorValidations2",
-            "line": 22
-          }
-        ],
-        "type": "scenario"
-      },
-      {
-        "description": "",
-        "id": "validate-error-message-on-login-functionality;validate-error-messages-on-login-screen",
-        "keyword": "Scenario Outline",
-        "line": 32,
-        "name": "Validate error messages on login screen",
-        "steps": [
-          {
-            "keyword": "Before",
-            "hidden": true,
-            "result": {
-              "status": "failed",
-              "duration": 77699,
-              "error_message": "Error: options.wsEndpoint is required\n    at assert (C:\\TryCucumberPlaywright\\node_modules\\playwright-core\\lib\\coreBundle.js:638:11)\n    at BrowserType2.connect (C:\\TryCucumberPlaywright\\node_modules\\playwright-core\\lib\\coreBundle.js:58315:9)\n    at World.<anonymous> (C:\\TryCucumberPlaywright\\support\\hooks.js:12:35)"
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Given ",
-            "line": 24,
-            "name": "User launches 'https://rahulshettyacademy.com/loginpagePractise/' and verify the title is 'LoginPage Practise | Rahul Shetty Academy'",
-            "match": {
-              "location": "steps\\Login.steps.js:5"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 25,
-            "name": "User enters valid username and password as 'sree3' and 'Value3'",
-            "match": {
-              "location": "steps\\Login.steps.js:10"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 26,
-            "name": "User clicks on the 'Sign In' button",
-            "match": {
-              "location": "steps\\Login.steps.js:26"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 27,
-            "name": "User verifies the error message displayed as 'Incorrect username/password.'",
-            "match": {
-              "location": "steps\\Login.steps.js:30"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          }
-        ],
-        "tags": [
-          {
-            "name": "@ErrorValidations2",
-            "line": 22
-          }
-        ],
-        "type": "scenario"
-      }
-    ],
-    "id": "validate-error-message-on-login-functionality",
-    "line": 1,
-    "keyword": "Feature",
-    "name": "Validate Error message on login functionality",
-    "tags": [],
-    "uri": "features\\ErrorValidation.feature"
-  },
-  {
-    "description": "",
-    "elements": [
-      {
-        "description": "",
-        "id": "validate-login-functionality;verify-user-is-successfully-logged-in-with-the-correct-credentials",
-        "keyword": "Scenario",
-        "line": 4,
-        "name": "Verify User is successfully logged in with the correct credentials",
-        "steps": [
-          {
-            "keyword": "Before",
-            "hidden": true,
-            "result": {
-              "status": "failed",
-              "duration": 67200,
-              "error_message": "Error: options.wsEndpoint is required\n    at assert (C:\\TryCucumberPlaywright\\node_modules\\playwright-core\\lib\\coreBundle.js:638:11)\n    at BrowserType2.connect (C:\\TryCucumberPlaywright\\node_modules\\playwright-core\\lib\\coreBundle.js:58315:9)\n    at World.<anonymous> (C:\\TryCucumberPlaywright\\support\\hooks.js:12:35)"
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Given ",
-            "line": 5,
-            "name": "User launches 'https://rahulshettyacademy.com/loginpagePractise/' and verify the title is 'LoginPage Practise | Rahul Shetty Academy'",
-            "match": {
-              "location": "steps\\Login.steps.js:5"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 6,
-            "name": "User enters valid username and password as 'rahulshettyacademy' and 'Learning@830$3mK2'",
-            "match": {
-              "location": "steps\\Login.steps.js:10"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 7,
-            "name": "User selects 'User' radio button",
-            "match": {
-              "location": "steps\\Login.steps.js:14"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 8,
-            "name": "User selects 'Teacher' dropdown",
-            "match": {
-              "location": "steps\\Login.steps.js:18"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 9,
-            "name": "User checks terms and conditions checkbox",
-            "match": {
-              "location": "steps\\Login.steps.js:22"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 10,
-            "name": "User clicks on the 'Sign In' button",
-            "match": {
-              "location": "steps\\Login.steps.js:26"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 11,
-            "name": "User should be redirected to the Dashboard page",
-            "match": {
-              "location": "steps\\Dashboard.steps.js:4"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 12,
-            "name": "User sees all the products on the screen",
-            "match": {
-              "location": "steps\\Dashboard.steps.js:9"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 13,
-            "name": "User selects Add to cart for 'Nokia Edge' device",
-            "match": {
-              "location": "steps\\Dashboard.steps.js:13"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 14,
-            "name": "User clicks checkout button",
-            "match": {
-              "location": "steps\\Dashboard.steps.js:17"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 15,
-            "name": "User verifies 'Nokia Edge' is displayed in Checkout page",
-            "match": {
-              "location": "steps\\Checkout.steps.js:5"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 16,
-            "name": "User clicks 'Checkout' button",
-            "match": {
-              "location": "steps\\Checkout.steps.js:10"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "keyword": "After",
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 76800
+              "duration": 373607400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "User launches the website \"https://webdriveruniversity.com/\"",
+            "match": {
+              "location": "steps\\AIPlayground_steps_mcp.js:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 842636400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "User clicks the link \"AI Testing Playground\"",
+            "match": {
+              "location": "steps\\AIPlayground_steps_mcp.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 208963800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "User should see the section \"6. Moving Target\"",
+            "match": {
+              "location": "steps\\AIPlayground_steps_mcp.js:14"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 10001540300,
+              "error_message": "Error: function timed out, ensure the promise resolves within 10000 milliseconds\n    at Timeout.<anonymous> (C:\\TryCucumberPlaywright\\node_modules\\@cucumber\\cucumber\\lib\\time.js:64:20)\n    at listOnTimeout (node:internal/timers:605:17)\n    at process.processTimers (node:internal/timers:541:7)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "User clicks the button \"Catch me\"",
+            "match": {
+              "location": "steps\\AIPlayground_steps_mcp.js:18"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "User should verify the button is still available",
+            "match": {
+              "location": "steps\\AIPlayground_steps_mcp.js:22"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
             }
           }
         ],
         "tags": [
           {
-            "name": "@CheckoutProducts",
+            "name": "@AIMovingTarget",
             "line": 3
           }
         ],
         "type": "scenario"
       }
     ],
-    "id": "validate-login-functionality",
+    "id": "ai-testing-playground-interactions",
     "line": 1,
     "keyword": "Feature",
-    "name": "Validate Login Functionality",
+    "name": "AI Testing Playground interactions",
     "tags": [],
-    "uri": "features\\Login.feature"
+    "uri": "features\\AIPlayground_mcp.feature"
   }
 ]

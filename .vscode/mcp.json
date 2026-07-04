@@ -1,0 +1,22 @@
+{
+  "servers": {
+    "playwright-mcp": {
+      "type": "stdio",
+      "sandboxEnabled": false,
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@0.0.77"
+      ],
+      "cwd": "${workspaceFolder}"
+    },
+    "playwright-test": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "playwright",
+        "run-test-mcp-server"
+      ]
+    }
+  },
+  "inputs": []
+}
